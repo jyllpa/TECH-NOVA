@@ -1,0 +1,216 @@
+<!DOCTYPE html> 
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TechNova Pro | Innovación Institucional 2025</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <style>
+        :root {
+            --primary: #0062ff;
+            --secondary: #6c757d;
+            --accent: #00f2fe;
+            --dark: #0f172a;
+            --light: #f8fafc;
+            --glass: rgba(255, 255, 255, 0.05);
+        }
+
+        * { margin: 0; padding: 0; box-sizing: border-box; scroll-behavior: smooth; }
+        body { font-family: 'Plus Jakarta Sans', sans-serif; background: var(--light); color: var(--dark); overflow-x: hidden; }
+
+        /* HEADER & NAV */
+        header { 
+            background: rgba(15, 23, 42, 0.9); 
+            backdrop-filter: blur(15px); 
+            position: fixed; width: 100%; top: 0; z-index: 1000; 
+            padding: 1.2rem 5%; display: flex; justify-content: space-between; align-items: center;
+        }
+        .logo { color: white; font-weight: 800; font-size: 1.6rem; text-decoration: none; }
+        .logo span { color: var(--primary); }
+        nav ul { display: flex; list-style: none; gap: 2rem; }
+        nav a { color: #cbd5e1; text-decoration: none; font-weight: 500; transition: 0.3s; font-size: 0.9rem; }
+        nav a:hover { color: var(--accent); }
+
+        /* HERO SECTION */
+        .hero { 
+            height: 100vh; 
+            background: linear-gradient(rgba(15, 23, 42, 0.7), rgba(15, 23, 42, 0.7)), 
+                        url('https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=1920&q=80');
+            background-size: cover; background-position: center;
+            display: flex; align-items: center; justify-content: center; text-align: center; color: white; padding: 0 5%;
+        }
+        .hero-content h1 { font-size: clamp(2.5rem, 6vw, 4rem); line-height: 1.1; margin-bottom: 1.5rem; font-weight: 800; }
+        .hero-content p { font-size: 1.2rem; max-width: 700px; margin: 0 auto 2rem; color: #94a3b8; }
+
+        /* BUTTONS */
+        .btn { padding: 14px 32px; border-radius: 8px; text-decoration: none; font-weight: 600; transition: 0.3s; display: inline-block; cursor: pointer; border: none; }
+        .btn-primary { background: var(--primary); color: white; box-shadow: 0 4px 15px rgba(0, 98, 255, 0.4); }
+        .btn-primary:hover { background: #0052d6; transform: translateY(-2px); }
+
+        /* SECCIONES */
+        section { padding: 100px 8%; }
+        .section-header { text-align: center; margin-bottom: 60px; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 10px; color: var(--dark); }
+
+        /* GRID SERVICIOS */
+        .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 30px; }
+        .card { background: white; padding: 40px; border-radius: 20px; box-shadow: 0 10px 30px rgba(0,0,0,0.05); transition: 0.3s; border: 1px solid #f1f5f9; }
+        .card:hover { border-color: var(--primary); transform: translateY(-5px); }
+        .card i { font-size: 2.5rem; color: var(--primary); margin-bottom: 20px; }
+
+        /* IMAGENES CON TEXTO (NOSOTROS) */
+        .split { display: grid; grid-template-columns: 1fr 1fr; gap: 50px; align-items: center; }
+        .split img { width: 100%; border-radius: 20px; box-shadow: 20px 20px 0px var(--primary); }
+
+        /* TESTIMONIOS */
+        .testimonial { background: var(--dark); color: white; }
+        .test-card { background: var(--glass); padding: 30px; border-radius: 15px; border: 1px solid rgba(255,255,255,0.1); }
+
+        /* FAQ */
+        .faq-item { background: white; margin-bottom: 10px; padding: 20px; border-radius: 10px; cursor: pointer; }
+        .faq-item summary { font-weight: 600; outline: none; list-style: none; display: flex; justify-content: space-between; }
+
+        /* FOOTER */
+        footer { background: #020617; color: #94a3b8; padding: 80px 8% 20px; }
+        .footer-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 40px; margin-bottom: 50px; }
+        .footer-links a { color: #94a3b8; text-decoration: none; display: block; margin-bottom: 10px; }
+        .socials a { color: white; font-size: 1.5rem; margin-right: 15px; }
+
+        /* RESPONSIVE */
+        @media (max-width: 768px) {
+            .split { grid-template-columns: 1fr; }
+            nav { display: none; }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="#" class="logo">TECH<span>NOVA</span></a>
+        <nav>
+            <ul>
+                <li><a href="#inicio">Inicio</a></li>
+                <li><a href="#servicios">Servicios</a></li>
+                <li><a href="#nosotros">Nosotros</a></li>
+                <li><a href="#blog">Blog</a></li>
+                <li><a href="#precios">Precios</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+        <a href="#contacto" class="btn btn-primary" style="padding: 10px 20px; font-size: 0.8rem;">COTIZAR</a>
+    </header>
+
+    <section id="inicio" class="hero">
+        <div class="hero-content">
+            <h1>Arquitectura Digital<br><span>del Mañana.</span></h1>
+            <p>Transformamos instituciones mediante inteligencia artificial, ciberseguridad avanzada y desarrollo de software escalable.</p>
+            <div style="display: flex; gap: 15px; justify-content: center;">
+                <a href="#servicios" class="btn btn-primary">Nuestras Soluciones</a>
+                <a href="https://vimeo.com" target="_blank" class="btn" style="color: white; border: 1px solid white;">Ver Demo <i class="fas fa-play" style="margin-left: 8px;"></i></a>
+            </div>
+        </div>
+    </section>
+
+    <section id="servicios">
+        <div class="section-header">
+            <h2>Servicios Especializados</h2>
+            <p>Soluciones diseñadas para la era de la hiper-automatización.</p>
+        </div>
+        <div class="grid-3">
+            <div class="card">
+                <i class="fas fa-cloud-bolt"></i>
+                <h3>Infraestructura Cloud</h3>
+                <p>Migración y gestión de datos en la nube con disponibilidad del 99.9%.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-robot"></i>
+                <h3>IA Implementada</h3>
+                <p>Chatbots inteligentes y análisis predictivo para toma de decisiones.</p>
+            </div>
+            <div class="card">
+                <i class="fas fa-shield-halved"></i>
+                <h3>Ciberseguridad</h3>
+                <p>Protección contra ataques de día cero y auditorías constantes.</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="nosotros" style="background: #fff;">
+        <div class="split">
+            <div>
+                <img src="https://images.unsplash.com/photo-1522071820081-009f0129c71c?auto=format&fit=crop&w=800&q=80" alt="Equipo trabajando">
+            </div>
+            <div>
+                <small style="color: var(--primary); font-weight: 700; text-transform: uppercase;">Nuestra Historia</small>
+                <h2 style="font-size: 2.5rem; margin: 15px 0;">Más de 15 años conectando ideas con tecnología.</h2>
+                <p style="margin-bottom: 25px;">No solo escribimos código; construimos los cimientos de instituciones que quieren liderar el mercado global. Nuestra metodología ágil garantiza resultados en tiempo récord.</p>
+                <ul style="list-style: none; margin-bottom: 30px;">
+                    <li><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Partners oficiales de AWS y Google Cloud.</li>
+                    <li><i class="fas fa-check-circle" style="color: var(--primary); margin-right: 10px;"></i> Soporte técnico 24/7 certificado.</li>
+                </ul>
+                <a href="#" class="btn btn-primary">Leer más</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="testimonial">
+        <div class="section-header">
+            <h2 style="color: white;">Lo que dicen nuestros clientes</h2>
+        </div>
+        <div class="grid-3">
+            <div class="test-card">
+                <p>"TechNova rediseñó nuestra plataforma educativa y la velocidad de carga aumentó un 200%. Increíble trabajo."</p>
+                <h4 style="margin-top: 20px;">- Juan Pérez, CEO de EduTech</h4>
+            </div>
+            <div class="test-card">
+                <p>"La seguridad era nuestra mayor preocupación. Con sus protocolos, dormimos tranquilos."</p>
+                <h4 style="margin-top: 20px;">- María Silva, Directora de Finanzas</h4>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="section-header">
+            <h2>Preguntas Frecuentes</h2>
+        </div>
+        <div style="max-width: 800px; margin: 0 auto;">
+            <details class="faq-item">
+                <summary>¿Cuánto tiempo toma un proyecto institucional? <i class="fas fa-chevron-down"></i></summary>
+                <p style="margin-top: 15px;">Depende de la complejidad, pero una web base suele estar lista en 4 a 6 semanas.</p>
+            </details>
+            <details class="faq-item">
+                <summary>¿Ofrecen mantenimiento post-lanzamiento? <i class="fas fa-chevron-down"></i></summary>
+                <p style="margin-top: 15px;">Sí, contamos con planes de soporte mensual para actualizaciones y seguridad.</p>
+            </details>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-grid">
+            <div>
+                <h3 style="color: white; margin-bottom: 20px;">TECHNOVA</h3>
+                <p>Liderando la transformación digital institucional en toda Latinoamérica.</p>
+            </div>
+            <div class="footer-links">
+                <h4 style="color: white; margin-bottom: 20px;">Enlaces</h4>
+                <a href="#servicios">Servicios</a>
+                <a href="#nosotros">Nosotros</a>
+                <a href="#blog">Blog</a>
+                <a href="https://www.linkedin.com" target="_blank">Trabaja con nosotros</a>
+            </div>
+            <div class="socials">
+                <h4 style="color: white; margin-bottom: 20px;">Síguenos</h4>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-instagram"></i></a>
+            </div>
+        </div>
+        <hr style="border: 0; border-top: 1px solid #1e293b; margin-bottom: 20px;">
+        <p style="text-align: center; font-size: 0.8rem;">&copy; 2025 TechNova S.A. | <a href="#" style="color: #94a3b8;">Política de Privacidad</a></p>
+    </footer>
+
+</body>
+</html>
